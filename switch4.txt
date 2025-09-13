@@ -1,0 +1,18 @@
+#include<stdio.h>
+int main(){
+ int m;
+printf("enter mounth(1-12)");
+scanf("%d",&m);
+switch(m){
+  case1:case3:case7:case8:case10:case12:
+print("31days");
+break;
+case4:case6:case9:case11:
+ printf("30days");break:
+case2:
+ printf("28or29days(february");break;
+default:
+ printf("invaild mounth");
+}
+return 0;
+}
